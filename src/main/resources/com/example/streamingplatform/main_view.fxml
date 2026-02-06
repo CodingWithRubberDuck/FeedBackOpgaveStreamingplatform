@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+
+
+<TabPane fx:id="tabPaneMainView" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="662.0" prefWidth="937.0" tabClosingPolicy="UNAVAILABLE" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.streamingplatform.ui.MainController">
+  <tabs>
+    <Tab text="Film">
+         <content>
+            <fx:include fx:id="borderPaneMovieView" source="movie_view.fxml" />
+         </content>
+    </Tab>
+    <Tab text="Brugere">
+         <content>
+            <fx:include fx:id="borderPaneUserView" source="user_view.fxml" />
+         </content>
+    </Tab>
+      <Tab text="Favoritter ">
+         <content>
+            <fx:include fx:id="borderPaneFavoriteView" source="favorite_view.fxml" />
+         </content>
+      </Tab>
+      <Tab text="Prototype">
+         <content>
+            <fx:include source="prototype_view.fxml" />
+         </content>
+      </Tab>
+  </tabs>
+</TabPane>
